@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Result – Leading University</title>
+  <link rel="icon" href="assets/logo.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="assets/brand.jpg" alt="Leading University" /></a>
+      <button class="hamburger" id="openMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Slide-in menu ===== -->
+  <div class="menu-overlay" id="menuOverlay"></div>
+  <nav class="side-menu" id="sideMenu" aria-label="Main menu">
+    <div class="menu-head">
+      <div class="brand"><img src="assets/brand.jpg" alt="Leading University" /></div>
+      <button class="close-btn" id="closeMenu" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="menu-list">
+      <li><div class="menu-row" onclick="location.href='index.html'"><span>Home</span></div></li>
+      <li><div class="menu-row disabled"><span>About Us</span><span class="caret">&#9662;</span></div></li>
+      <li><div class="menu-row disabled"><span>Admission</span><span class="caret">&#9662;</span></div></li>
+      <li><div class="menu-row disabled"><span>CRISP</span><span class="caret">&#9662;</span></div></li>
+      <li><div class="menu-row disabled"><span>IQAC</span></div></li>
+      <li><div class="menu-row disabled"><span>Faculty Members</span><span class="caret">&#9662;</span></div></li>
+      <li><div class="menu-row disabled"><span>Faculty</span><span class="caret">&#9662;</span></div></li>
+      <li class="expanded">
+        <div class="menu-row" data-toggle><span>Student Portal</span><span class="caret">&#9662;</span></div>
+        <ul class="submenu">
+          <li class="link" onclick="location.href='result-portal.html'">Result</li>
+          <li class="inactive">Guide line for Tuition Fees Payment System</li>
+          <li class="inactive">Register</li>
+          <li class="inactive">Programmer&rsquo;s Rank-list</li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ===== Title banner ===== -->
+  <section class="portal-hero">
+    <div class="card"><h1>View Course Results</h1></div>
+  </section>
+
+  <!-- ===== Form ===== -->
+  <div class="portal-wrap">
+    <form class="portal-form" id="resultForm" autocomplete="off">
+      <label for="studentId">Student ID</label>
+      <input type="text" id="studentId" name="studentId" />
+
+      <label for="dob">Date of Birth (Y-m-d) - Verification Required</label>
+      <input type="text" id="dob" name="dob" placeholder="2002-02-01" />
+
+      <button type="submit" class="view-btn">VIEW RESULT</button>
+
+      <div class="form-error" id="formError"></div>
+
+      <!-- fake Cloudflare Turnstile widget -->
+      <div class="turnstile" id="turnstile">
+        <div class="left">
+          <span class="cb" id="cfCheck"></span>
+          <span>Verify you are human</span>
+        </div>
+        <div class="right">
+          <b>CLOUDFLARE</b>
+          <span><a href="#">Privacy</a> • <a href="#">Help</a></span>
+        </div>
+      </div>
+    </form>
+  </div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/portal.js"></script>
+</body>
+</html>

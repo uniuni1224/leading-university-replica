@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Result – Leading University</title>
+  <link rel="icon" href="assets/logo.jpg" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="assets/brand.jpg" alt="Leading University" /></a>
+      <button class="hamburger" id="openMenu" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- ===== Slide-in menu ===== -->
+  <div class="menu-overlay" id="menuOverlay"></div>
+  <nav class="side-menu" id="sideMenu" aria-label="Main menu">
+    <div class="menu-head">
+      <div class="brand"><img src="assets/brand.jpg" alt="Leading University" /></div>
+      <button class="close-btn" id="closeMenu" aria-label="Close menu">&times;</button>
+    </div>
+    <ul class="menu-list">
+      <li><div class="menu-row" onclick="location.href='index.html'"><span>Home</span></div></li>
+      <li><div class="menu-row disabled"><span>About Us</span><span class="caret">&#9662;</span></div></li>
+      <li><div class="menu-row disabled"><span>Admission</span><span class="caret">&#9662;</span></div></li>
+      <li><div class="menu-row disabled"><span>CRISP</span><span class="caret">&#9662;</span></div></li>
+      <li><div class="menu-row disabled"><span>IQAC</span></div></li>
+      <li><div class="menu-row disabled"><span>Faculty Members</span><span class="caret">&#9662;</span></div></li>
+      <li><div class="menu-row disabled"><span>Faculty</span><span class="caret">&#9662;</span></div></li>
+      <li class="expanded">
+        <div class="menu-row" data-toggle><span>Student Portal</span><span class="caret">&#9662;</span></div>
+        <ul class="submenu">
+          <li class="link" onclick="location.href='result-portal.html'">Result</li>
+          <li class="inactive">Guide line for Tuition Fees Payment System</li>
+          <li class="inactive">Register</li>
+          <li class="inactive">Programmer&rsquo;s Rank-list</li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ===== Result ===== -->
+  <main class="result-page">
+    <div class="result-container">
+      <a class="back-link" href="result-portal.html">&larr; Back to result search</a>
+
+      <!-- Student info -->
+      <div class="info-card">
+        <div class="info-head">Student Information</div>
+        <div class="info-grid">
+          <div class="cell"><div class="k">Student ID</div><div class="v">0182420012101056</div></div>
+          <div class="cell"><div class="k">Name</div><div class="v">Ibrahim Sami Adil</div></div>
+          <div class="cell"><div class="k">Semester</div><div class="v">Fall-2024</div></div>
+          <div class="cell"><div class="k">Program</div><div class="v">B. Sc. in Computer Science &amp; Engineering</div></div>
+          <div class="cell"><div class="k">Department</div><div class="v">Computer Science &amp; Engineering</div></div>
+          <div class="cell"><div class="k">Credit Completed</div><div class="v">44.75</div></div>
+          <div class="cell"><div class="k">CGPA</div><div class="v"><span class="badge cgpa">3.50</span></div></div>
+          <div class="cell"><div class="k">Grade</div><div class="v"><span class="badge grade">A-</span></div></div>
+        </div>
+      </div>
+
+      <!-- Spring 2025 -->
+      <div class="sem-block">
+        <div class="sem-title">Spring - 2025</div>
+        <table class="result-table">
+          <thead>
+            <tr><th>Code</th><th>Course Title</th><th class="center">Credit</th><th class="center">GP</th><th class="center">Grade</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="code">GED-1171</td><td>Physics: Heat, Light and Sound</td><td class="center">3.00</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+            <tr><td class="code">PHY-1272</td><td>Physics: Sessional</td><td class="center">0.75</td><td class="center">3.75</td><td class="center grade-pill">A</td></tr>
+            <tr><td class="code">MAT-1251</td><td>Differential Equation, Laplace Transform and Fourier Analysis</td><td class="center">3.00</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+            <tr><td class="code">CSE-1212</td><td>Structured Programming: Sessional</td><td class="center">0.75</td><td class="center">3.75</td><td class="center grade-pill">A</td></tr>
+            <tr><td class="code">CSE-1211</td><td>Structured Programming</td><td class="center">3.00</td><td class="center">3.75</td><td class="center grade-pill">A</td></tr>
+            <tr><td class="code">EEE-1221</td><td>Electrical Circuits</td><td class="center">3.00</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+            <tr><td class="code">EEE-1222</td><td>Electrical Circuits: Sessional</td><td class="center">0.75</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+          </tbody>
+        </table>
+        <div class="sem-summary"><span>Credit: <b>14.25</b></span><span>Semester GPA: <b>3.58</b></span></div>
+      </div>
+
+      <!-- Summer 2025 -->
+      <div class="sem-block">
+        <div class="sem-title">Summer - 2025</div>
+        <table class="result-table">
+          <thead>
+            <tr><th>Code</th><th>Course Title</th><th class="center">Credit</th><th class="center">GP</th><th class="center">Grade</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="code">CSE-2112</td><td>Data Structures: Sessional</td><td class="center">0.75</td><td class="center">3.75</td><td class="center grade-pill">A</td></tr>
+            <tr><td class="code">CSE-2111</td><td>Data Structures</td><td class="center">3.00</td><td class="center">3.75</td><td class="center grade-pill">A</td></tr>
+            <tr><td class="code">EEE-2122</td><td>Electronic Devices and Circuits: Sessional</td><td class="center">0.75</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+            <tr><td class="code">GED-1201</td><td>Introduction to Sociology</td><td class="center">3.00</td><td class="center">3.25</td><td class="center grade-pill">B+</td></tr>
+            <tr><td class="code">EEE-2121</td><td>Electronic Devices and Circuits</td><td class="center">3.00</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+            <tr><td class="code">MAT-2151</td><td>Coordinate Geometry and Vector Analysis</td><td class="center">3.00</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+          </tbody>
+        </table>
+        <div class="sem-summary"><span>Credit: <b>13.50</b></span><span>Semester GPA: <b>3.51</b></span></div>
+      </div>
+
+      <!-- Fall 2024 -->
+      <div class="sem-block">
+        <div class="sem-title">Fall - 2024</div>
+        <table class="result-table">
+          <thead>
+            <tr><th>Code</th><th>Course Title</th><th class="center">Credit</th><th class="center">GP</th><th class="center">Grade</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="code">CSE-1102</td><td>Introduction to Computing: Sessional</td><td class="center">1.50</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+            <tr><td class="code">GED-1131</td><td>Basic English</td><td class="center">2.00</td><td class="center">4.00</td><td class="center grade-pill">A+</td></tr>
+            <tr><td class="code">GED-1122</td><td>Basic Computer Applications</td><td class="center">2.00</td><td class="center">3.75</td><td class="center grade-pill">A</td></tr>
+            <tr><td class="code">GED-1145</td><td>Bangladesh Studies: History, Society and Culture of BD</td><td class="center">2.00</td><td class="center">3.25</td><td class="center grade-pill">B+</td></tr>
+            <tr><td class="code">MAT-1151</td><td>Calculus and Linear Algebra</td><td class="center">3.00</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+            <tr><td class="code">CSE-1101</td><td>Introduction to Computing</td><td class="center">2.00</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+            <tr><td class="code">GED-1262</td><td>Computer Aided Engineering Drawing</td><td class="center">1.50</td><td class="center">3.25</td><td class="center grade-pill">B+</td></tr>
+            <tr><td class="code">CSE-1151</td><td>Discrete Mathematics</td><td class="center">3.00</td><td class="center">3.50</td><td class="center grade-pill">A-</td></tr>
+          </tbody>
+        </table>
+        <div class="sem-summary"><span>Credit: <b>17.00</b></span><span>Semester GPA: <b>3.54</b></span></div>
+      </div>
+
+    </div>
+  </main>
+
+  <script src="js/menu.js"></script>
+</body>
+</html>
